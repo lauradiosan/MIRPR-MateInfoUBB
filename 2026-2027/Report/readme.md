@@ -18,7 +18,7 @@
 - Metodologia experimentala (care sunt întrebările la care ar trebui să răspundă exeperimentele efectuate)  si parametrii algoritmilor
 - Rezultatele obtinute (măsurile de performanţă calculate ca urmare a aplicării clor 2 algoritmi inteligenti pentru rezolvarea problemei
 - Analiza statistica a rezultatelor obtinute si diferite studii de ablatie
-- fiecare experiemnt trebuie documentat cu respectarea recomandarilor de [aici](2026-2027\Projects\checkList.md)
+- fiecare experiemnt trebuie documentat cu respectarea recomandarilor de [aici](checkList.md)
 
 
 **Concluzii si posibile imbunatatiri**
